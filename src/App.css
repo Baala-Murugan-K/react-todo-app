@@ -1,0 +1,109 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+:root{
+  --bg-gradient: linear-gradient(135deg,#f6f8fd 0%,#e9f0ff 100%);
+  --accent: #4f46e5;
+  --muted: #6b7280;
+  --card: #ffffff;
+}
+
+body{
+  background: var(--bg-gradient);
+}
+
+header.App-header{
+  text-align: center;
+  padding: 20px 12px;
+  background: linear-gradient(90deg, rgba(79,70,229,1) 0%, rgba(99,102,241,1) 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(16,24,40,0.08);
+}
+
+.App-main{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.App-content .content-card{
+  width: 100%;
+  max-width: 720px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(15,23,42,0.08);
+  text-align: center;
+}
+
+/* Center the AddItem form */
+.addForm{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 12px auto;
+  max-width: 720px;
+}
+
+.addForm label{ font-weight:600; color:var(--muted); }
+.addForm input{ padding:8px 10px; border-radius:6px; border:1px solid rgba(16,24,40,0.06); }
+.addForm button{ display:flex; align-items:center; justify-content:center; padding:8px 10px; border-radius:6px; border:1px solid rgba(16,24,40,0.06); background:var(--accent); color:white; cursor:pointer; }
+
+/* Center the SearchItem form and match AddItem styling */
+.searchForm{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 12px auto;
+  max-width: 720px;
+}
+
+.searchForm label{ font-weight:600; color:var(--muted); }
+.searchForm input{ padding:8px 10px; border-radius:6px; border:1px solid rgba(16,24,40,0.06); width: 100%; max-width:420px; }
+
+.items{ list-style: none; padding: 0; margin: 0; }
+
+.item{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin: 8px 0;
+  background: var(--card);
+  border: 1px solid rgba(16,24,40,0.04);
+}
+
+.item .left{ display:flex; align-items:center; gap:10px; }
+.item-label{ font-weight:600; color:#111827 }
+
+.btn-delete{
+  background: transparent;
+  border: 1px solid rgba(16,24,40,0.08);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--muted);
+}
+.btn-delete:hover{ background: rgba(16,24,40,0.03); }
+
+footer.App-footer{
+  text-align: center;
+  padding: 14px 12px;
+  background: linear-gradient(90deg, rgba(246,248,253,1) 0%, rgba(239,246,255,1) 100%);
+  color: var(--muted);
+  border-top: 1px solid rgba(16,24,40,0.04);
+}
+
+@media (max-width:480px){
+  .App-content .content-card{ padding: 12px; }
+  .item{ padding: 10px; }
+}

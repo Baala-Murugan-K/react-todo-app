@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "checked": true,
+      "item": "Go to the gym"
+    },
+    {
+      "id": 2,
+      "checked": false,
+      "item": "Go to the market"
+    },
+    {
+      "id": 3,
+      "checked": true,
+      "item": "Go to the park"
+    },
+    {
+      "id": 4,
+      "checked": false,
+      "item": "Eat Food in 9Am"
+    }
+  ]
+}
